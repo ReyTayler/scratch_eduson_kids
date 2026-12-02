@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="320" viewBox="0 0 902 320">
+<g fill="#F0EBFF" stroke="#644BB0" stroke-width="5">
+  <rect x="49" y="79" width="288" height="162" rx="16"/>
+  <rect x="397" y="52" width="216" height="216" rx="16"/>
+  <rect x="691" y="16" width="162" height="288" rx="16"/>
+</g>
+<g fill="none" stroke="#9B83DC" stroke-width="5.5" stroke-linecap="round">
+  <path d="M70 117V99h20m226 18V99h-20M70 203v18h20m226-18v18h-20"/>
+  <path d="M418 90V72h20m154 18V72h-20M418 230v18h20m154-18v18h-20"/>
+  <path d="M712 54V36h20m100 18V36h-20M712 266v18h20m100-18v18h-20"/>
+</g>
+<g fill="#30205A" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
+  <text x="193" y="176" font-size="44">16:9</text>
+  <text x="505" y="176" font-size="44">1:1</text>
+  <text x="772" y="176" font-size="44">9:16</text>
+</g>
+</svg>

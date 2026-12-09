@@ -1,0 +1,106 @@
+/* Lesson 5 layouts on the Eduson Kids 1280 × 720 stage. */
+.audience .sl-body { padding: 59px 80px 62px; gap: 15px; }
+.audience .lesson-window .sl-body { padding: 0 50px 30px; gap: 13px; }
+.audience .lead, .audience .lesson-window .lead { font-size: 24px; line-height: 1.32; }
+.audience .visual { gap: 16px; }
+.audience .visual > .strip, .audience .sl-body > .strip { flex: none; }
+.audience .strip { padding: 11px 17px; font-size: 22px; line-height: 1.32; }
+.audience .strip-green { background: var(--ek-green-pale); border-color: var(--ek-green-deep); }
+.audience .lesson-question p { font-size: 23px; line-height: 1.28; }
+.audience .lesson-question { margin: 0; padding: 12px 17px; }
+.audience .lesson-copy { font: 600 22px/1.35 var(--f-body); }
+.audience .prompt-card { box-shadow: none; border: 0; background: #f0eef9; padding: 23px 19px 16px; }
+.audience .prompt-card .pc-tag { box-shadow: none; font-size: 18px; top: -14px; }
+.audience .prompt-card .pc-text { font-size: 21px; line-height: 1.4; }
+.audience .prompt-card .pc-text .hl { color: #49349c; }
+.audience .info-card { padding: 20px 22px; }
+.audience .info-card h3 { font-size: 26px; margin-bottom: 9px; }
+.audience .info-card p { font-size: 23px; line-height: 1.35; }
+.audience ul.clean li { font-size: 23px; line-height: 1.32; align-items: baseline; }
+.audience .agenda { gap: 12px; }
+.audience .agenda-row { padding: 12px 20px; gap: 22px; }
+.audience .agenda-row .t { flex-basis: 118px; font-size: 21px; }
+.audience .agenda-row .tt { font-size: 25px; }
+.audience .kind-break .bubble { width: 940px; padding: 30px 48px; }
+.audience .kind-break .fig { display: flex; flex: none; align-items: center; justify-content: center; height: 165px; margin: 12px 0; }
+.audience .kind-break .fig > svg { display: block; width: 100%; height: 100%; max-height: 100%; }
+.audience .kind-practice .steps li { padding: 10px 16px; font-size: 23px; }
+.audience .kind-practice .steps li::before { flex-basis: 38px; height: 38px; font-size: 20px; }
+
+.audience .art-row, .audience .split { display: flex; gap: 22px; flex: 1; min-height: 0; }
+.audience .art-row > *, .audience .split > * { flex: 1 1 0; min-width: 0; }
+.audience .stack { display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.audience .art {
+  container-type: size;
+  min-height: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 7px;
+}
+.audience .art-frame {
+  position: relative;
+  width: min(100%, calc((100cqh - 31px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #172343;
+}
+.audience .art-frame > img { width: 100%; height: 100%; display: block; }
+.audience .art figcaption { font: 800 21px/1.15 var(--f-head); color: #2c2852; text-align: center; }
+.audience .cover-card { width: 880px; padding-bottom: 17px; }
+.audience .cover-card h1 { font-size: 55px; padding-block: 23px 11px; }
+.audience .cover-card .cover-sub { padding-bottom: 17px; }
+.audience .cover-reference { margin: 0 auto 16px; }
+.audience .cover-reference img { display: block; width: auto; height: 254px; margin: 0 auto; border-radius: 14px; }
+.audience .skill-figure { flex: 1; display: flex; min-height: 0; }
+.audience .skill-figure img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.audience .score-demo > .art-row { flex: 2; }
+.audience .score-demo > .steps { align-self: center; }
+.audience .score-demo .steps li { font-size: 20px; padding-block: 10px; }
+.audience .score-demo .steps li::before { height: 36px; flex-basis: 36px; font-size: 18px; }
+.audience .sl-10 .visual { padding-top: 11px; }
+.audience .sl-10 .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.audience .sl-10 .steps li { min-height: 70px; padding: 13px 17px; font-size: 23px; }
+.audience .criteria-table { width: 100%; border-collapse: collapse; font-size: 23px; }
+.audience .criteria-table th, .audience .criteria-table td { padding: 10px 14px; border: 1px solid #ded8ef; text-align: left; }
+.audience .criteria-table th { background: #f0ecfc; }
+.audience .criteria-table th:not(:first-child), .audience .criteria-table td:not(:first-child) { text-align: center; width: 18%; }
+.audience .prompt-choice-quiz .qz { display: flex; flex: 1 1 0; flex-direction: column; justify-content: center; }
+.audience .prompt-choice-quiz .qz-opts { display: grid; width: 100%; gap: 11px; }
+.audience .prompt-choice-quiz .qz-opt { min-height: 76px; width: 100%; text-align: left; font-size: 22px; }
+/* Questions reserve room for feedback, so showing it does not move the illustration. */
+.audience .qz-opts { display: flex; align-items: flex-start; gap: 10px; flex: none; }
+.audience .qz-opt {
+  margin-bottom: 5px;
+  min-width: 105px;
+  padding: 8px 13px;
+  border: 2px solid var(--ek-ink);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 0 var(--ek-ink);
+  color: var(--ek-ink);
+  font: 700 21px/1.18 var(--f-head);
+}
+.audience .qz-opt:hover { background: #fff; border-color: var(--ek-ink); }
+.audience .qz-opt:active, .audience .qz-opt.is-ok, .audience .qz-opt.is-no { transform: translateY(5px); box-shadow: none; }
+.audience .qz-opt.is-ok { background: var(--ek-green-pale); border-color: var(--ek-green-deep); color: #0b5b39; }
+.audience .qz-opt.is-no { background: var(--ek-red-pale); border-color: var(--ek-red-deep); color: #7a2e2e; }
+.audience .qz-opt::after { content: '✓'; visibility: hidden; display: inline-block; width: 1.05em; margin-left: .2em; text-align: center; }
+.audience .qz-opt.is-ok::after { visibility: visible; }
+.audience .qz-opt.is-no::after { content: '✗'; visibility: visible; }
+.audience .qz-fb { visibility: hidden; color: #0b5b39; font: 600 19px/1.28 var(--f-body); margin: 0; }
+.audience .qz-fb.show { visibility: visible; }
+.audience .qz-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 4px 16px; flex: none; padding: 10px 16px; margin: 0; }
+.audience .qz-line .qz-fb { grid-column: 1 / -1; }
+.audience .qz-q { margin: 0; padding-top: 7px; font: 600 22px/1.25 var(--f-body); }
+.audience .qz-row { display: flex; align-items: flex-start; gap: 20px; padding: 12px 15px; border-radius: 15px; background: #f5f5f9; }
+.audience .row-prompt { flex: 1; min-width: 0; align-self: center; }
+.audience .row-prompt p:first-child { margin: 0 0 3px; font: 600 24px/1.25 var(--f-body); }
+.audience .sl-5 .qz-opt { min-width: 125px; }
+.audience .sl-12 .qz-opt { min-width: 138px; }
+.audience .sl-27 .visual { gap: 22px; }
+.fallback-image { display: block; width: min(640px, 100%); max-height: 50vh; object-fit: contain; margin: 0 auto; }
+.fallback-open { display: inline-block; color: #4b3cb1; font-weight: 700; padding: 8px 0; }

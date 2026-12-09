@@ -1,0 +1,57 @@
+/* Only media-specific additions; designbook layout, typography and cards are reused. */
+.audience .video-art {justify-content:center}
+.audience .video-art .art-frame {width:min(100%, calc((100cqh - 40px) * 16 / 9));}
+.audience .video-art video {display:block;width:100%;height:100%;object-fit:contain;background:#172343}
+.audience .video-art figcaption {display:flex;align-items:center;justify-content:center;gap:12px}
+.audience .video-actions:not([hidden]) {display:inline-flex;gap:7px}
+.audience .video-actions button {border:2px solid var(--ek-ink);border-radius:10px;background:#fff;padding:4px 10px;font:700 18px/1.1 var(--f-head);color:var(--ek-ink);cursor:pointer}
+.audience .video-actions .video-play {min-width:106px;background:var(--ek-violet-bg);box-shadow:0 3px 0 var(--ek-ink)}
+.audience .video-actions .video-play:active {transform:translateY(3px);box-shadow:none}
+.audience .video-actions button:focus-visible {outline:3px solid var(--ek-violet-deep);outline-offset:3px}
+.audience .reveal-box {display:flex;align-items:center;gap:18px}
+.audience .reveal-box p {flex:1}
+.audience .tap {border:2px solid var(--ek-violet-deep);background:#fff;border-radius:12px;padding:8px 14px;min-width:226px;color:#392d75;font:700 20px var(--f-head);cursor:pointer}
+.audience .tap[aria-expanded="true"] {background:var(--ek-violet-bg)}
+.audience .tap-answer {visibility:hidden;width:330px;font:700 20px/1.2 var(--f-body);color:#2c2852}
+.audience .tap-answer.on {visibility:visible}
+.audience .prompt-vote {display:flex;flex:1;justify-content:center;flex-direction:column;gap:8px;padding:14px}
+.audience .prompt-vote .qz-opts {display:grid;grid-auto-rows:1fr;width:100%;gap:12px}
+.audience .prompt-vote .qz-opt {width:100%;height:100%;min-height:92px;text-align:left;padding:12px 16px;font-size:20px}
+.audience .lesson-six-2 .split > .agenda {flex:3}
+.audience .lesson-six-2 .split > .stack {flex:2}
+.audience .lesson-six-2 .agenda {justify-content:center}
+.audience .lesson-six-2 .agenda-row .t {flex-basis:86px}
+.audience .lesson-six-2 .agenda-row .tt {font-size:22px}
+.audience .lesson-six-2 .sl-body {padding-block:80px 76px}
+.audience .lesson-six-10 .steps {display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.audience .lesson-six-10 .steps li {padding:10px 16px;font-size:22px}
+.audience .lesson-six-22 .steps {display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.audience .lesson-six-22 .steps li {font-size:21px}
+.audience .lesson-six-24 .visual,.audience .lesson-six-27 .visual {gap:12px}
+.audience .lesson-six-30 .skill-figure {max-height:220px}
+.audience .lesson-six-31 .prompt-card .pc-text {font-size:19px}
+.speaker-panel a {color:#4b3cb1}
+.audience .visual > .art {flex:1}
+.audience .lesson-six-24 .sl-body,.audience .lesson-six-27 .sl-body {gap:7px}
+.audience .lesson-six-24 .prompt-card,.audience .lesson-six-27 .prompt-card {padding:19px 18px 9px}
+.audience .lesson-six-24 .visual,.audience .lesson-six-27 .visual {gap:6px}
+.audience .lesson-six-24 .strip,.audience .lesson-six-27 .strip {padding:7px 14px}
+.audience .source-thumb{display:flex;align-items:center;gap:14px;font:700 19px/1.2 var(--f-head);color:var(--ek-ink)}
+.audience .source-thumb img{width:142px;aspect-ratio:16/9;object-fit:contain;border-radius:10px}
+/* Enlarge the paired clips while keeping the reference window and prompt card. */
+.audience .lesson-six-24 .sl-body,.audience .lesson-six-27 .sl-body {padding-bottom:8px}
+.audience .lesson-six-24 .prompt-card,.audience .lesson-six-27 .prompt-card {padding-top:14px;padding-bottom:7px}
+/* Переключение трёх локальных роликов в сетке дизайнбука. */
+.audience .robot-tabs{display:flex;gap:8px;justify-content:center}
+.audience .robot-tab{flex:1;border:2px solid var(--ek-ink);border-radius:10px;background:#fff;color:var(--ek-ink);padding:8px 5px;font:700 20px var(--f-head);box-shadow:0 3px 0 var(--ek-ink);cursor:pointer}
+.audience .robot-tab[aria-pressed="true"]{background:var(--ek-violet-bg)}
+.audience .lesson-six-23 .source-thumb img{width:115px}
+.audience .lesson-six-23 .prompt-card .pc-text{font-size:19px}
+.audience .lesson-six-23 .reveal-box .tap-answer{width:220px}
+.audience .robot-switch{display:flex;flex-direction:column;min-height:0}
+.audience .robot-switch > .video-art{flex:1}
+
+.audience .prompt-vote .qz-opt {padding:8px 10px;overflow:visible}
+.audience .prompt-vote .prompt-card {display:block;text-align:left;margin:14px 0 0;padding:20px 12px 8px}
+.audience .prompt-vote .pc-tag {font-size:15px}
+.audience .prompt-vote .pc-text {display:block;font-size:18px;line-height:1.3}

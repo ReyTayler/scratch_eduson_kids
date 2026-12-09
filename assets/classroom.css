@@ -1,0 +1,37 @@
+/* Feedback and retry occupy the reserved band above the slide content. */
+.audience .classroom-actions {
+  position:absolute;z-index:6;left:80px;top:12px;
+  display:flex;align-items:center;gap:9px;max-width:650px;
+}
+.audience .classroom-feedback {
+  margin:0;padding:5px 12px;border-radius:11px;
+  font:700 17px/1.22 var(--f-body);
+}
+.audience .classroom-feedback:empty,
+.audience .classroom-announcement,
+.audience .classroom-feedback-inline {
+  position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+  overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
+.audience .classroom-feedback[data-result="correct"] {background:var(--ek-green-pale);color:#0b5b39}
+.audience .classroom-feedback[data-result="wrong"] {background:var(--ek-red-pale);color:#7a2e2e}
+.audience .classroom-reset {padding:5px 11px;white-space:nowrap;border-color:var(--ek-line)}
+.audience .qz-opt[aria-disabled="true"] {cursor:default}
+.audience .qz-opt[aria-disabled="true"]:not(.is-ok) {opacity:.64}
+
+.audience .reveal-card {position:relative}
+.audience .reveal-card-button {position:static;flex:0 0 160px;border:0;white-space:nowrap;justify-content:center;font-size:17px}
+.audience .reveal-card-button::after {content:"";position:absolute;inset:0;border-radius:inherit}
+.audience .kind-exit .steps li.reveal-card::after {content:none}
+.audience .reveal-card-button:focus-visible::after {outline:3px solid var(--ek-violet-deep);outline-offset:3px}
+.audience .reveal-card-button:hover {background:#5143bd;color:#fff}
+.audience .reveal-card.opened .reveal-card-button {background:var(--ek-violet-bg);color:#392d75}
+.audience .reveal-card .qa-answer:not(.on),
+.audience .reveal-card .reply:not(.on) {display:block;visibility:hidden}
+.audience .reveal-svg-control {overflow:visible}
+.audience .reveal-hit-area,
+.audience .reveal-hit-area:hover {
+  display:block;width:100%;height:100%;background:transparent;
+  border:0;padding:0;border-radius:14px;
+}
+.audience .reveal-hit-area:focus-visible {outline:3px solid var(--ek-violet-deep);outline-offset:-4px}

@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
-url=Path('video-1/dist/index.html').resolve().as_uri()
+url=Path('video-1/dist/source.html').resolve().as_uri()
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',headless=True)
  for w,h in ((1280,720),(1920,1080)):
